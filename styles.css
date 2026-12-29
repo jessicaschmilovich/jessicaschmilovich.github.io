@@ -35,9 +35,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-h1,
-h2,
-h3 {
+h1, h2, h3 {
   font-weight: 700;
 }
 
@@ -112,7 +110,7 @@ a:focus-visible {
   height: auto;
 }
 
-.nav-logo-img+.nav-logo-text {
+.nav-logo-img + .nav-logo-text {
   margin-left: 0.5rem;
 }
 
@@ -227,7 +225,7 @@ a:focus-visible {
   line-height: 1.75;
 }
 
-.section-about p+p {
+.section-about p + p {
   margin-top: 1.1rem;
 }
 
@@ -327,6 +325,34 @@ a:focus-visible {
   line-height: 1.65;
 }
 
+.card-toggle {
+  display: none;
+  grid-column: 1;
+  grid-row: 5;
+  justify-self: start;
+  margin-top: 0.7rem;
+  padding: 0.3rem 0.9rem;
+  background: var(--card-bg);
+  border: none;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--pink-deep);
+  cursor: pointer;
+  transition: background 0.25s, color 0.25s;
+}
+
+.card-toggle:hover {
+  background: var(--pink-bright);
+  color: var(--white-bg);
+}
+
+.card-toggle:focus-visible {
+  outline: 3px solid var(--pink-bright);
+  outline-offset: 3px;
+}
+
 .section-awards {
   padding-bottom: 2rem;
 }
@@ -416,18 +442,15 @@ a:focus-visible {
   .awards-list {
     grid-template-columns: 1fr;
   }
-
   .card {
     grid-template-columns: 1fr;
     grid-template-rows: auto;
     padding: 1.4rem 1.5rem;
   }
-
   .card-header h3,
   .card-role {
     padding-right: 0;
   }
-
   .card-text {
     grid-column: 1;
     grid-row: 4;
@@ -443,41 +466,45 @@ a:focus-visible {
   .navbar {
     padding: 0.6rem 1.5rem;
   }
-
   .nav-logo-img {
     width: 2.4rem;
   }
-
   .nav-links li {
     margin-left: 1.4rem;
   }
-
   .nav-links a {
     font-size: 0.95rem;
   }
-
   .section {
     padding: 1.3rem 1.25rem;
   }
-
   .section-main {
     padding: 2.8rem 1rem 0.8rem;
   }
-
   .section-header h2 {
     font-size: 1.7rem;
   }
-
   .section-about .section-content {
     padding: 1.5rem 1.4rem;
   }
-
   .section-about p {
     font-size: 1.05rem;
   }
-
   .card-header h3 {
     font-size: 1.2rem;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .card-text:not(.open) {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 6;
+    line-clamp: 6;
+    overflow: hidden;
+  }
+  .card-toggle {
+    display: inline-block;
   }
 }
 
@@ -485,32 +512,25 @@ a:focus-visible {
   .navbar {
     padding: 0.5rem 1rem;
   }
-
   .nav-logo-img {
     width: 2rem;
   }
-
   .nav-links li {
     margin-left: 0.9rem;
   }
-
   .nav-links a {
     font-size: 0.82rem;
   }
-
   .card {
     padding: 1.2rem 1.15rem;
   }
-
   .icon-grid {
     gap: 1.2rem;
   }
-
   .icon-link {
     width: 3.5rem;
     height: 3.5rem;
   }
-
   .icon-img {
     width: 3rem;
   }
@@ -520,14 +540,13 @@ a:focus-visible {
   html {
     scroll-behavior: auto;
   }
-
   #typewriter-name::after,
   .navbar::after {
     animation: none;
   }
-
   .card,
   .card::before,
+  .card-toggle,
   .awards-list li,
   .icon-link,
   .nav-logo {
