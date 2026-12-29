@@ -35,7 +35,9 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   font-weight: 700;
 }
 
@@ -110,7 +112,7 @@ a:focus-visible {
   height: auto;
 }
 
-.nav-logo-img + .nav-logo-text {
+.nav-logo-img+.nav-logo-text {
   margin-left: 0.5rem;
 }
 
@@ -225,7 +227,7 @@ a:focus-visible {
   line-height: 1.75;
 }
 
-.section-about p + p {
+.section-about p+p {
   margin-top: 1.1rem;
 }
 
@@ -396,19 +398,22 @@ a:focus-visible {
 }
 
 .section-icons {
-  padding-top: 1rem;
-  padding-bottom: 2.5rem;
+  max-width: none;
+  margin-top: 1.5rem;
+  padding: 1.1rem 1rem;
+  background: var(--card-bg);
+  border-top: 1px solid var(--pink-soft);
 }
 
 .icon-grid {
   display: flex;
   justify-content: center;
-  gap: 2.2rem;
+  gap: 4rem;
 }
 
 .icon-link {
-  width: 4rem;
-  height: 4rem;
+  width: 4.4rem;
+  height: 4.4rem;
   background: var(--white-bg);
   border: 2.5px solid var(--pink-light);
   border-radius: 50%;
@@ -426,14 +431,14 @@ a:focus-visible {
 }
 
 .icon-img {
-  width: 3.5rem;
+  width: 3.85rem;
 }
 
 .footer {
   background: var(--white-bg);
   text-align: center;
   padding: 1.3rem 1rem;
-  font-size: 1.15rem;
+  font-size: 1.3rem;
   color: var(--text-dark);
   border-top: 1px solid var(--pink-soft);
 }
@@ -442,15 +447,18 @@ a:focus-visible {
   .awards-list {
     grid-template-columns: 1fr;
   }
+
   .card {
     grid-template-columns: 1fr;
     grid-template-rows: auto;
     padding: 1.4rem 1.5rem;
   }
+
   .card-header h3,
   .card-role {
     padding-right: 0;
   }
+
   .card-text {
     grid-column: 1;
     grid-row: 4;
@@ -466,30 +474,39 @@ a:focus-visible {
   .navbar {
     padding: 0.6rem 1.5rem;
   }
+
   .nav-logo-img {
     width: 2.4rem;
   }
+
   .nav-links li {
     margin-left: 1.4rem;
   }
+
   .nav-links a {
     font-size: 0.95rem;
   }
+
   .section {
     padding: 1.3rem 1.25rem;
   }
+
   .section-main {
     padding: 2.8rem 1rem 0.8rem;
   }
+
   .section-header h2 {
     font-size: 1.7rem;
   }
+
   .section-about .section-content {
     padding: 1.5rem 1.4rem;
   }
+
   .section-about p {
     font-size: 1.05rem;
   }
+
   .card-header h3 {
     font-size: 1.2rem;
   }
@@ -503,6 +520,7 @@ a:focus-visible {
     line-clamp: 6;
     overflow: hidden;
   }
+
   .card-toggle {
     display: inline-block;
   }
@@ -512,27 +530,34 @@ a:focus-visible {
   .navbar {
     padding: 0.5rem 1rem;
   }
+
   .nav-logo-img {
     width: 2rem;
   }
+
   .nav-links li {
     margin-left: 0.9rem;
   }
+
   .nav-links a {
     font-size: 0.82rem;
   }
+
   .card {
     padding: 1.2rem 1.15rem;
   }
+
   .icon-grid {
-    gap: 1.2rem;
+    gap: 1.5rem;
   }
+
   .icon-link {
-    width: 3.5rem;
-    height: 3.5rem;
+    width: 3.9rem;
+    height: 3.9rem;
   }
+
   .icon-img {
-    width: 3rem;
+    width: 3.4rem;
   }
 }
 
@@ -540,10 +565,12 @@ a:focus-visible {
   html {
     scroll-behavior: auto;
   }
+
   #typewriter-name::after,
   .navbar::after {
     animation: none;
   }
+
   .card,
   .card::before,
   .card-toggle,
