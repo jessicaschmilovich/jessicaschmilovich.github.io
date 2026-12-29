@@ -440,6 +440,18 @@
       }
 
       typeName();
+
+      document.querySelectorAll(".card-text").forEach((text) => {
+        const toggle = document.createElement("button");
+        toggle.type = "button";
+        toggle.className = "card-toggle";
+        toggle.textContent = "Read more";
+        toggle.addEventListener("click", () => {
+          const open = text.classList.toggle("open");
+          toggle.textContent = open ? "Show less" : "Read more";
+        });
+        text.after(toggle);
+      });
     });
   </script>
 </body>
