@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jessica Schmilovich</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" href="/favicon.ico" type="image/x-icon" />
   <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
@@ -125,7 +125,7 @@
               May 2026); Community Leader (Apr 2025)</strong></p>
           <p class="card-text">
             Oversee Technovation's community of 250+ Student Ambassadors across 35+ countries. Coach
-            ambassadors through office hours and check-ins to recruit and mentor students building
+            ambassadors through office hours and check-ins to recruit and mentor students to build
             technology solutions that address the UN Sustainable Development Goals in their communities.
             Represented Florida as Student Ambassador to cultivate interest in tech entrepreneurship and
             promote STEM education and tech literacy through workshops and mentorship for Technovation Girls
@@ -133,7 +133,8 @@
             communications platform, wrote the monthly newsletter, and led virtual workshops as a
             stipend-awarded Community Leader. Published Flip the Switch, a mental wellness app, in
             Technovation's AI in Action curriculum and as an SDG 3 Power Solution, equipping 300,000+
-            students globally to create health-focused technology solutions.
+            students globally to create health-focused technology solutions. Featured by EY and SmartBrief
+            as a 2024 Global Semifinalist and Student Ambassador.
           </p>
         </div>
 
@@ -295,7 +296,7 @@
         </li>
         <li>
           <span class="award-title">Winner, Congressional App Challenge (Nov 2024)</span><br />
-          <span class="award-text">Won in Florida's 22nd District for developing <em>Flip the Switch</em>, a
+          <span class="award-text">Won in Florida's 22nd District for developing Flip the Switch, a
             cross-platform AI-powered mental wellness app. Showcased in the U.S. Capitol for one year and featured on
             the U.S. House of Representatives website. Presented at #HouseOfCode, the largest student computer science
             festival in the United States, to 300+ students, educators, and members of Congress. Built using JavaScript
@@ -305,7 +306,7 @@
         <li>
           <span class="award-title">Global Semifinalist, Technovation Girls (Jun 2024)</span><br />
           <span class="award-text">Selected as a Global Semifinalist (top 10% of 3200+ entries) for developing
-            <em>AuthentiCheck AI</em>, a web platform leveraging machine learning to detect AI-generated misinformation
+            AuthentiCheck AI, a web platform leveraging machine learning to detect AI-generated misinformation
             in texts, images, and voices. Participated in the Senior Division. Built with HTML, Python, ReScript, and
             Nix. Currently serving 1,000+ users.</span>
         </li>
@@ -439,6 +440,18 @@
       }
 
       typeName();
+
+      document.querySelectorAll(".card-text").forEach((text) => {
+        const toggle = document.createElement("button");
+        toggle.type = "button";
+        toggle.className = "card-toggle";
+        toggle.textContent = "Read more";
+        toggle.addEventListener("click", () => {
+          const open = text.classList.toggle("open");
+          toggle.textContent = open ? "Show less" : "Read more";
+        });
+        text.after(toggle);
+      });
     });
   </script>
 </body>
